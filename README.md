@@ -80,6 +80,11 @@ The full memory map is at the top of `src/zp.asm`.
 `64tass.exe` and writes the D81 with `c1541.exe`. `run.bat` also starts it in VICE (`xscpu64`);
 the VICE and ROM paths are set in that file.
 
+The two build tools are included in this repository:
+
+- **64tass**, the 65816 cross assembler, from SourceForge: <https://sourceforge.net/projects/tass64/>
+- **c1541**, the disk image tool that comes with the VICE emulator: <https://vice-emu.sourceforge.io/>
+
 `dbgjoy` in `src/zp.asm` is ORed into the joystick, so a test script can fly the ship.
 
 ## License
@@ -87,5 +92,6 @@ the VICE and ROM paths are set in that file.
 Copyright (C) 2026 Scott Hutter. Super Galaxy Rescue 64 is free software under the GNU General Public
 License, version 3; see [LICENSE](LICENSE). It comes with no warranty.
 
-`64tass.exe` and `c1541.exe` are separate programs with their own authors and licenses, included only
-for building: [64tass](https://tass64.sourceforge.net/) and [VICE](https://vice-emu.sourceforge.io/).
+[64tass](https://sourceforge.net/projects/tass64/) and c1541 (part of
+[VICE](https://vice-emu.sourceforge.io/)) are separate programs with their own authors and licenses,
+included only for building.
