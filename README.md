@@ -4,7 +4,9 @@ A rescue-flight game for the Commodore 64 with a CMD SuperCPU and 16 MB of Super
 The mining colonies of a ringed giant's moons are coming apart. Take your ship down to the
 habitats' landing decks, bring the crews aboard, and fly them home to the station.
 
-`target\galaxyrescue64.d81`: `LOAD"*",8,1` then `RUN`.
+Download `galaxyrescue64.d81` from the
+[releases page](https://github.com/xlar54/galaxyrescue64/releases), or build it yourself (it is written
+to `target\`). Then `LOAD"*",8,1` and `RUN`.
 
 ## Playing
 
@@ -79,3 +81,11 @@ The full memory map is at the top of `src/zp.asm`.
 the VICE and ROM paths are set in that file.
 
 `dbgjoy` in `src/zp.asm` is ORed into the joystick, so a test script can fly the ship.
+
+## License
+
+Copyright (C) 2026 Scott Hutter. Super Galaxy Rescue 64 is free software under the GNU General Public
+License, version 3; see [LICENSE](LICENSE). It comes with no warranty.
+
+`64tass.exe` and `c1541.exe` are separate programs with their own authors and licenses, included only
+for building: [64tass](https://tass64.sourceforge.net/) and [VICE](https://vice-emu.sourceforge.io/).
